@@ -12,3 +12,4 @@ models/.cache/
 
 # Ignore nested repo to avoid accidental submodule add
 models/SOLIDER-REID/
+models/FastTracker/
