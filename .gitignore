@@ -1,0 +1,14 @@
+.DS_Store
+__pycache__/
+*.pyc
+
+# Local outputs and caches
+output/
+models/.cache/
+
+# Large model weights (GitHub 100MB limit)
+*.pt
+*.pth
+
+# Ignore nested repo to avoid accidental submodule add
+models/SOLIDER-REID/
